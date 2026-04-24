@@ -283,14 +283,19 @@ To run a subset:
 
 ---
 
-## AI usage (`.plan`)
+## AI Usage (.plan)
 
-Parts of this codebase were developed or refactored with **AI coding assistants** (e.g. Cursor). To keep intent and review notes discoverable:
+Parts of this codebase were developed with the assistance of AI tools (e.g., Cursor).
 
-- See **[`.plan/README.md`](.plan/README.md)** for how we suggest storing plans, session summaries, and disclosure snippets.
-- Treat AI-generated changes like any other contribution: **run tests**, **review migrations**, and **avoid committing secrets**.
+To ensure transparency and traceability, all relevant information is documented in the `.plan` folder, including:
 
-If your team uses Cursor **Plan** files elsewhere (e.g. under `.cursor/plans`), you can link or copy summaries into `.plan/` for a single place in-repo.
+- `plan.md`: development approach and steps
+- `decisions.md`: key technical decisions
+- `iterations.md`: evolution of the solution
+- `prompts.md`: prompts used during development
+- `architecture.md`: system design
+
+This allows reviewing how AI was used as a support tool during the development process.
 
 ---
 
