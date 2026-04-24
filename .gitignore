@@ -1,11 +1,27 @@
-HELP.md
-.gradle
-build/
-!gradle/wrapper/gradle-wrapper.jar
-!**/src/main/**/build/
-!**/src/test/**/build/
+# Build
+/build
+/.gradle
 
-### STS ###
+# Logs
+*.log
+logs/
+
+# Env
+.env
+.env.*
+
+# Gradle wrapper
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Eclipse / STS
 .apt_generated
 .classpath
 .factorypath
@@ -14,24 +30,20 @@ build/
 .springBeans
 .sts4-cache
 bin/
-!**/src/main/**/bin/
-!**/src/test/**/bin/
 
-### IntelliJ IDEA ###
-.idea
-*.iws
-*.iml
-*.ipr
-out/
-!**/src/main/**/out/
-!**/src/test/**/out/
-
-### NetBeans ###
+# NetBeans
 /nbproject/private/
 /nbbuild/
 /dist/
 /nbdist/
 /.nb-gradle/
 
-### VS Code ###
-.vscode/
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Plan (keep public, ignore private)
+.plan/*.local.*
+.plan/_private/

@@ -1,0 +1,12 @@
+.git
+.github
+.gradle
+build
+out
+bin
+.idea
+*.iml
+.cursor
+**/.DS_Store
+*.md
+terminals
